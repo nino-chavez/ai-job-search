@@ -1,0 +1,10 @@
+{
+  "source": "https://api.lever.co/v0/postings/shyftlabs?mode=json",
+  "observedAt": "2026-09-08",
+  "posting": {
+    "id": "4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd",
+    "text": "AI Engineer Intern",
+    "createdAt": 1784660393642,
+    "hostedUrl": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd"
+  }
+}

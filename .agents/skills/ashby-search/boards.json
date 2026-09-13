@@ -1,0 +1,110 @@
+[
+  {
+    "token": "openai",
+    "company": "OpenAI"
+  },
+  {
+    "token": "notion",
+    "company": "Notion"
+  },
+  {
+    "token": "ramp",
+    "company": "Ramp"
+  },
+  {
+    "token": "linear",
+    "company": "Linear"
+  },
+  {
+    "token": "cursor",
+    "company": "Cursor"
+  },
+  {
+    "token": "perplexity",
+    "company": "Perplexity"
+  },
+  {
+    "token": "cohere",
+    "company": "Cohere"
+  },
+  {
+    "token": "vanta",
+    "company": "Vanta"
+  },
+  {
+    "token": "replit",
+    "company": "Replit"
+  },
+  {
+    "token": "elevenlabs",
+    "company": "ElevenLabs"
+  },
+  {
+    "token": "langchain",
+    "company": "LangChain"
+  },
+  {
+    "token": "modal",
+    "company": "Modal"
+  },
+  {
+    "token": "baseten",
+    "company": "Baseten"
+  },
+  {
+    "token": "pinecone",
+    "company": "Pinecone"
+  },
+  {
+    "token": "supabase",
+    "company": "Supabase"
+  },
+  {
+    "token": "unstructured",
+    "company": "Unstructured"
+  },
+  {
+    "token": "mercor",
+    "company": "Mercor"
+  },
+  {
+    "token": "decagon",
+    "company": "Decagon"
+  },
+  {
+    "token": "sierra",
+    "company": "Sierra"
+  },
+  {
+    "token": "temporal",
+    "company": "Temporal"
+  },
+  {
+    "token": "docker",
+    "company": "Docker"
+  },
+  {
+    "token": "kong",
+    "company": "Kong"
+  },
+  {
+    "token": "redis",
+    "company": "Redis"
+  },
+  {
+    "token": "clickhouse",
+    "company": "ClickHouse"
+  },
+  {
+    "token": "airbyte",
+    "company": "Airbyte"
+  },
+  {
+    "token": "sentry",
+    "company": "Sentry"
+  },
+  {
+    "token": "posthog",
+    "company": "PostHog"
+  }
+]
