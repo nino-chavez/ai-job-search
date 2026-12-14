@@ -13,6 +13,17 @@ per-file diff commands.
 
 ## [Unreleased]
 
+### Changed
+
+- **Skills moved to `.agents/skills/`** - `job-application-assistant`, `scrape` and `upskill`
+  now live in `.agents/skills/`, the cross-client Agent Skills location Codex reads;
+  `.claude/skills/` keeps a symlink per skill so Claude Code and every documented path still
+  work. The scrape skill's folder is renamed `job-scraper` -> `scrape` to match its name.
+  **Upgrade:** gitignored personal state does not move with `git pull`. `/scrape` moves
+  `.claude/skills/job-scraper/job_scraper/` into place on its next run; to do it by hand, move
+  that folder to `.agents/skills/scrape/job_scraper/`, and any upskill reports from
+  `.claude/skills/upskill/upskill/` (now a symlink target) are unaffected.
+
 ### Added
 
 - **`/expand` project and portfolio expansion** (`.claude/commands/expand.md`,
