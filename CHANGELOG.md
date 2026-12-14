@@ -377,7 +377,7 @@ per-file diff commands.
   framework rules, not candidate data)" while Step 3.4 writes the user's match areas,
   career goals, energizing/draining tasks, financial situation and schedule constraints
   into it - and CI's placeholder-integrity job already guards it under "personal data may
-  have been committed". `job-scraper/search-queries.md`, which Step 3.8 fills with their
+  have been committed". `scrape/search-queries.md`, which Step 3.8 fills with their
   job boards, role titles, domain keywords, city and commute tiers, appeared nowhere in
   `reset.md` at all. Both are tracked and unignored, so the Step 1 preview asked the user
   to confirm a wipe list that omitted them and Step 4 then reported a blank profile while
@@ -407,7 +407,7 @@ per-file diff commands.
 
 - **Cross-portal `/scrape` contract pin** (#344) - a repo-level test deriving the Step 2
   search-output field list (`title`, `company`, `location`, `date`, `url`) from
-  `job-scraper/SKILL.md`'s own contract sentence and checking every installed portal
+  `scrape/SKILL.md`'s own contract sentence and checking every installed portal
   CLI's search source for it, so a portal that quietly stops emitting a contract field
   (the failure class jobnet and jobdanmark actually shipped before #339/#340) fails CI
   with a clean diff instead of degrading every `/scrape` run silently. The pin survived
@@ -465,7 +465,7 @@ per-file diff commands.
   weeks stale - evidence that previously lived only in the run's scrollback. An entry that is
   missing `source` predates the field and is never backfilled; a presented job with no
   `seen_jobs.json` entry at all points at fabrication, which the scraper's Rule 1 forbids.
-  Pinned by `tests/test_scrape_provenance.py`. `job-scraper/SKILL.md` sits outside the
+  Pinned by `tests/test_scrape_provenance.py`. `scrape/SKILL.md` sits outside the
   `framework_version`-marked set, so no version bump applies.
 
 ### Changed
@@ -484,7 +484,7 @@ per-file diff commands.
   could overwrite "Aarhus, Denmark" with "PASS" and no reader could tell which meaning a
   stored value carried. Legacy entries are read compatibly (a PASS/FAIL/FLAG string in
   `location` counts as the verdict when `location_verdict` is absent) and migrated on
-  re-write. The `seen_jobs` schema note in `job-scraper/SKILL.md` now also enumerates
+  re-write. The `seen_jobs` schema note in `scrape/SKILL.md` now also enumerates
   `location_verdict`/`language_gate`/`language_note`, so its "do not drop any of these
   fields" instruction finally covers the fields `/rank` calls as important as the score.
   Pinned by two new tests in `tests/test_rank_command.py`.
