@@ -62,7 +62,7 @@ The project is free under the MIT license. Your AI provider may charge for its s
 
 ## Workflow
 
-In Claude Code, use these commands. In another assistant, ask it to read and follow the matching file in `.claude/commands/`; `/scrape` lives in `.claude/skills/job-scraper/SKILL.md`.
+In Claude Code, use these commands. In another assistant, ask it to read and follow the matching file in `.claude/commands/`; `/scrape` lives in `.claude/skills/scrape/SKILL.md`.
 
 | Command | Purpose |
 | :--- | :--- |

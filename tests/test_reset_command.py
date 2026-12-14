@@ -16,7 +16,7 @@ Profile scope: the same class of gap, one scope over. /setup Step 3
 populates six skill files, and /reset profile cleared four of them -
 `04-job-evaluation.md` (the user's match areas, career goals, financial
 situation and schedule constraints) was listed by name as containing
-"framework rules, not candidate data", and `job-scraper/search-queries.md`
+"framework rules, not candidate data", and `scrape/search-queries.md`
 (their role titles, city and commute tiers) appeared nowhere in reset.md.
 Both are tracked and unignored, and CI's placeholder-integrity job guards
 04-job-evaluation.md under "personal data may have been committed", so a

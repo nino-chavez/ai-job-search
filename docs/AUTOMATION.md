@@ -4,7 +4,7 @@ An optional recurring scan searches for roles and refreshes a review queue. It d
 
 ## Setup
 
-Complete `/setup` in a private copy first. Review `.claude/skills/job-scraper/search-queries.md`, including your market and enabled sources. Run `/scrape` and `/rank` manually once before scheduling them.
+Complete `/setup` in a private copy first. Review `.claude/skills/scrape/search-queries.md`, including your market and enabled sources. Run `/scrape` and `/rank` manually once before scheduling them.
 
 Use your assistant's scheduling feature, if available. Choose the time, timezone, and repository folder yourself. A schedule that reads local files needs access to that machine and folder. This repository does not install or enable a schedule.
 

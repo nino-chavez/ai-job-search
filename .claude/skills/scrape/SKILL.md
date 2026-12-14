@@ -38,6 +38,10 @@ Optional arguments:
 
 ### Step 0: Load State
 
+0. **Upgrade check.** Before this release the skill lived at `.claude/skills/job-scraper/`. If
+   `.claude/skills/job-scraper/job_scraper/` still exists and holds files, move them into
+   `job_scraper/` here (do not overwrite a newer file of the same name), tell the user what
+   moved, then remove the empty old folder. This keeps dedup history and the Notion database id.
 1. Read `job_scraper/seen_jobs.json` (create if missing - start with `{"seen": {}}`)
 2. Read `job_search_tracker.csv` to extract already-applied companies+roles
 3. Read `search-queries.md` (this directory) for the search strategy
